@@ -1,6 +1,8 @@
 # 🌿 mongo-nvim 🌿
 MongoDB Integration in Neovim.
 
+<p align="center"><img src="assets/thumbnail.png" alt="mongo-nvim thumbnail" width="500"></p>
+
 **Browse MongoDB from Neovim! 🔎**
 
 ![mongonvim_compressed](https://user-images.githubusercontent.com/37300147/136668005-94f82166-20d3-484e-8868-4c1446a85689.gif)
