@@ -161,3 +161,7 @@ We're now ready to install lua-mongo:
 
 - [x] Delete document
 - [ ] Refresh document (if possible on update)
+
+## 📄 License
+
+[MIT](LICENSE)
